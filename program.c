@@ -1,14 +1,32 @@
 #include <stdio.h>
 
 int main(){
-    int n;
+    int a, b;
+    char operator;
 
-    printf("Enter a number:");
-    scanf("%d", &n);
+    printf("Enter A: ");
+    scanf("%d", &a);
 
+    printf("Enter B: ");
+    scanf("%d", &b);
 
-    for(int i=1; i<=10; i++)
-        printf("%d * %d = %d\n", n, i, n*i);
+    printf("Enter operator: ");
+    scanf(" %c", &operator);
+
+    if(operator == '+'){
+            printf("%d + %d = %d\n",a,b, a+b);
+    }else if(operator == '-'){
+            printf("%d - %d = %d\n",a,b, a-b);
+    }else if(operator == '*'){
+            printf("%d * %d = %d\n",a,b, a*b);
+    }else if(operator == '/'){
+        if(b!=0){
+            printf("%d / %d = %d\n",a,b, a/b);
+        }else{
+            printf("can't divide");
+        }
+    }else{
+        printf("invalid\n");
+        }
     return 0;
-    
 }
